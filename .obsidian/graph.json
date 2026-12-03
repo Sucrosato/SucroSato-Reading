@@ -6,17 +6,88 @@
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": true,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "tag:#root",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "path:AutoResearch/Concepts",
+      "color": {
+        "a": 1,
+        "rgb": 3899371
+      }
+    },
+    {
+      "query": "tag:#RL-Agentic-IQA",
+      "color": {
+        "a": 1,
+        "rgb": 14242732
+      }
+    },
+    {
+      "query": "tag:#MLLM-IQA",
+      "color": {
+        "a": 1,
+        "rgb": 15371042
+      }
+    },
+    {
+      "query": "tag:#AIGC-IQA",
+      "color": {
+        "a": 1,
+        "rgb": 15559996
+      }
+    },
+    {
+      "query": "tag:#CLIP-IQA",
+      "color": {
+        "a": 1,
+        "rgb": 11167470
+      }
+    },
+    {
+      "query": "tag:#ViT-IQA",
+      "color": {
+        "a": 1,
+        "rgb": 1941979
+      }
+    },
+    {
+      "query": "tag:#Self-Supervised",
+      "color": {
+        "a": 1,
+        "rgb": 8933355
+      }
+    },
+    {
+      "query": "tag:#FR-IQA",
+      "color": {
+        "a": 1,
+        "rgb": 2999153
+      }
+    },
+    {
+      "query": "tag:#NR-IQA",
+      "color": {
+        "a": 1,
+        "rgb": 3383459
+      }
+    }
+  ],
   "collapse-display": true,
-  "showArrow": false,
+  "showArrow": true,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
+  "collapse-forces": false,
+  "centerStrength": 0.300632911392405,
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.24192491286747597,
+  "scale": 0.666666666666677,
   "close": true
 }
