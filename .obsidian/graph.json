@@ -15,10 +15,45 @@
       }
     },
     {
-      "query": "path:AutoResearch/Concepts",
+      "query": "tag:#concept",
       "color": {
         "a": 1,
         "rgb": 3899371
+      }
+    },
+    {
+      "query": "tag:#Jev-Multimodal",
+      "color": {
+        "a": 1,
+        "rgb": 16153344
+      }
+    },
+    {
+      "query": "tag:#Jev-QA",
+      "color": {
+        "a": 1,
+        "rgb": 15749218
+      }
+    },
+    {
+      "query": "tag:#Jev-Architecture",
+      "color": {
+        "a": 1,
+        "rgb": 5146589
+      }
+    },
+    {
+      "query": "tag:#Jev-Routing",
+      "color": {
+        "a": 1,
+        "rgb": 14638068
+      }
+    },
+    {
+      "query": "tag:#Jev-Robustness",
+      "color": {
+        "a": 1,
+        "rgb": 13978458
       }
     },
     {
@@ -88,6 +123,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.666666666666677,
+  "scale": 0.9346552651840833,
   "close": true
 }
