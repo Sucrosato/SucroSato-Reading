@@ -15,7 +15,7 @@ created: 2026-12-07
 # Vanilla Jev-IQA 基线实施方案（6×RTX 3090 服务器执行指南）
 
 > **文档定位**：本文档用于直接指导 **6×RTX 3090 服务器上的 Antigravity SSH 会话**完成环境检查、缺失模型与数据集下载、最朴实（Zero Architecture Hack）的 Jev-like NR-IQA 基线训练与标准化评测闭环，为后续架构创新（前缀双向/共享视觉前缀并行分支、排序/校准损失、快慢双系统级联）提供干净的消融基准。
-> 相关背景笔记：[[Jev（System One 决策模型）]]、[[IQA（图像质量评估）]]、[[Visual Jev (2026)]]、[[DeQA-Score (2025)]]
+> 相关背景笔记：[[Jev（System One 决策模型）]]、[[IQA（图像质量评估）]]、[[SingVL S1 (2026)]]、[[Visual Jev (2026)]]、[[DeQA-Score (2025)]]
 
 ---
 

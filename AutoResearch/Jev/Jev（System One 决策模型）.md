@@ -32,7 +32,7 @@ tags:
 | 阶段 / 模块 | 核心议题 | 代表性工作 |
 | :-- | :-- | :-- |
 | **1. 开源复现与原生架构** | 通用 LLM 概率读出、KL 锚定微调、排列不变性与空值感知、多叉区间连续解码 | [[LLM-as-Jev (2026)]], [[Releasing the Inner Jev (2026)]], [[Jeva (2026)]], [[NumericJev (2026)]] |
-| **2. 多模态 Jev 与视觉/音频扩展** | 共享视觉前缀并行分支、端到端像素选择、多模态三原语质量评分 | [[Visual Jev (2026)]], [[PixelJev (2026)]], [[Qwen-Audio-Jev (2026)]] |
+| **2. 多模态 Jev 与视觉/音频扩展** | 共享视觉前缀并行分支、前缀双向混合注意力底座、端到端像素选择、多模态三原语质量评分 | [[Visual Jev (2026)]], [[SingVL S1 (2026)]], [[PixelJev (2026)]], [[Qwen-Audio-Jev (2026)]] |
 | **3. 媒体质量评估先驱（Jev-QA）** | 文本特征零样本视频质量评估、与 MLLM-IQA 软分布评分基线对照 | [[JEVQA (2026)]], [[Q-Align (2024)]], [[DeQA-Score (2025)]], [[Q-Insight (2025)]] |
 | **4. 置信度路由与双系统级联** | 高置信直出、低置信升级至工具型/推理型 System-2 诊断模型 | [[JEV-as-a-Judge (2026)]], [[Tool-IQA (2026)]], [[IQA-T1 (2026)]], [[VGIQA (2026)]], [[AgenticIQA (2026)]] |
 | **5. 偏置、一致性、证据归因与安全** | 字面选项偏置、选择偏差、概率一致性、单次前向证据归因与视觉黑盒攻击 | [[Type-Safe Is Not Error-Free (2026)]], [[Selection Bias in Jev (2026)]], [[Probabilistic Coherence in System One (2026)]], [[Jevidence (2026)]], [[VisualJevBench (2026)]] |

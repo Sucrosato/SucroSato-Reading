@@ -22,5 +22,5 @@ tags:
 3. **`SCORE`（有序等级打分）**：在有序标尺（如 1–5 级或 2–10 级）上输出分布概率及数学期望，与 [[主观质量评估与MOS]] 及 [[Q-Align (2024)]] 的离散等级打分范式高度同源。
 
 ### 实现路径分化
-- **架构保持型（LM-head Readout）**：直接读取开源 LLM/VLM 末位候选词元的 logits，配合轻量 LoRA 与 KL 锚定微调（如 [[LLM-as-Jev (2026)]]、[[Releasing the Inner Jev (2026)]]、[[Visual Jev (2026)]]）。
+- **架构保持型（LM-head Readout）**：直接读取开源 LLM/VLM 末位候选词元的 logits，配合轻量 LoRA、KL 锚定微调或前缀双向注意力改造（如 [[LLM-as-Jev (2026)]]、[[Releasing the Inner Jev (2026)]]、[[Visual Jev (2026)]]、[[SingVL S1 (2026)]]）。
 - **原生/专用决策头型**：在解码器隐状态上挂载专用决策头或从第一性原理设计满足排列不变性与空值感知的结构（如 [[Qwen-Audio-Jev (2026)]]、[[Jeva (2026)]]）。
