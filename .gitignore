@@ -2,3 +2,4 @@ workspace.json
 /.obsidian/workspace.json
 *.pptx
 *.ppt
+.obsidian/graph.json
