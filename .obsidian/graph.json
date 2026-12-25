@@ -124,9 +124,13 @@
   "linkStrength": 1,
   "linkDistance": 250,
 <<<<<<< HEAD
+<<<<<<< HEAD
   "scale": 0.9346552651840846,
 =======
   "scale": 0.6557319786361986,
+>>>>>>> origin/main
+=======
+  "scale": 0.9193250195728344,
 >>>>>>> origin/main
   "close": true
 }
